@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-We create the world and ourselves; - Ming-Dao Deng
+I am thankful to all who said no to me. It is because of them that I'm doing it myself. - Albert Einstein
 <!--END_QUOTE-->
 
 ---
