@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-I am thankful to all who said no to me. It is because of them that I'm doing it myself. - Albert Einstein
+Do it with passion, or not at all. - Rosa Nouchette Carey
 <!--END_QUOTE-->
 
 ---
