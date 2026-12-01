@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Do it with passion, or not at all. - Rosa Nouchette Carey
+The most important thing is to enjoy your life, to be happy, it's all that matters. - Audrey Hepburn
 <!--END_QUOTE-->
 
 ---
