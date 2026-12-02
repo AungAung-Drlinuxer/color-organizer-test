@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-The most important thing is to enjoy your life, to be happy, it's all that matters. - Audrey Hepburn
+I don't ever give up. I'd have to be dead or completely incapacitated. - Elon Musk
 <!--END_QUOTE-->
 
 ---
