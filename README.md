@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-I don't ever give up. I'd have to be dead or completely incapacitated. - Elon Musk
+Yesterday is history, tomorrow is a mystery, today is God's gift, that's why we call it the present. - Joan Rivers
 <!--END_QUOTE-->
 
 ---
