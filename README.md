@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Yesterday is history, tomorrow is a mystery, today is God's gift, that's why we call it the present. - Joan Rivers
+The pen is the tongue of the mind. - Miguel de Cervantes
 <!--END_QUOTE-->
 
 ---
