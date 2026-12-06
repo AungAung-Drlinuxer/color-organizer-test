@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-The pen is the tongue of the mind. - Miguel de Cervantes
+Thinking is the hardest work there is, which is probably the reason why so few engage in it. - Henry Ford
 <!--END_QUOTE-->
 
 ---
