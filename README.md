@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Thinking is the hardest work there is, which is probably the reason why so few engage in it. - Henry Ford
+Be brave to stand for what you believe in even if you stand alone. - Roy T. Bennett
 <!--END_QUOTE-->
 
 ---
