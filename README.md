@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Be brave to stand for what you believe in even if you stand alone. - Roy T. Bennett
+Each time we don't say what we wanna say, we're dying. - Yoko Ono
 <!--END_QUOTE-->
 
 ---
