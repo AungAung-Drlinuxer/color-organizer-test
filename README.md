@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Each time we don't say what we wanna say, we're dying. - Yoko Ono
+A man is literally what he thinks. - James Allen
 <!--END_QUOTE-->
 
 ---
