@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-If your mind is empty, it is always ready for anything, it is open to everything. - Shunryu Suzuki
+The truth is heavy, therefore few care to carry it. - Winston Churchill
 <!--END_QUOTE-->
 
 ---
