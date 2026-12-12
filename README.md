@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-The truth is heavy, therefore few care to carry it. - Winston Churchill
+Never regret your past. Rather, embrace it as the teacher that it is. - Robin Sharma
 <!--END_QUOTE-->
 
 ---
