@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Never regret your past. Rather, embrace it as the teacher that it is. - Robin Sharma
+Opportunity comes when you continually push forward. - Sonia Ricotti
 <!--END_QUOTE-->
 
 ---
