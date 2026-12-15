@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-The easiest way in the world to make enemies is to hire friends. - George Lorimer
+If you want to be happy, do not dwell in the past, do not worry about the future, focus on living fully in the present. - Roy T. Bennett
 <!--END_QUOTE-->
 
 ---
