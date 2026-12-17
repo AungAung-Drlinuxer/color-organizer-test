@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Fiction is the truth inside the lie. - Stephen King
+Treat everyone with politeness and kindness, not because they are nice, but because you are. - Roy T. Bennett
 <!--END_QUOTE-->
 
 ---
