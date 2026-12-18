@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Treat everyone with politeness and kindness, not because they are nice, but because you are. - Roy T. Bennett
+The truly rich men are the ones who have health, loved ones and a work they love. - Maxime Lagace
 <!--END_QUOTE-->
 
 ---
