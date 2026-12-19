@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-The truly rich men are the ones who have health, loved ones and a work they love. - Maxime Lagace
+Have a vision, trust yourself, break some rules, ignore the naysayers, don't be afraid to fail. - Arnold Schwarzenegger
 <!--END_QUOTE-->
 
 ---
