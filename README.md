@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Have a vision, trust yourself, break some rules, ignore the naysayers, don't be afraid to fail. - Arnold Schwarzenegger
+Peace if possible, truth at all costs. - Martin Luther
 <!--END_QUOTE-->
 
 ---
