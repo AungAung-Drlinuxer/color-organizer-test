@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Peace if possible, truth at all costs. - Martin Luther
+Always seek out the seed of triumph in every adversity. - Og Mandino
 <!--END_QUOTE-->
 
 ---
