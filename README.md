@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Always seek out the seed of triumph in every adversity. - Og Mandino
+Failure is the highway to success. - Og Mandino
 <!--END_QUOTE-->
 
 ---
