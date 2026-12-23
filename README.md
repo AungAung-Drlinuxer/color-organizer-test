@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Failure is the highway to success. - Og Mandino
+If you aim at nothing, you will hit it every time. - Zig Ziglar
 <!--END_QUOTE-->
 
 ---
