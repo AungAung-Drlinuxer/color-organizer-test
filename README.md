@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-If you aim at nothing, you will hit it every time. - Zig Ziglar
+I enjoy life when things are happening. I don't care if it's good things or bad things. That means you're alive. - Joan Rivers
 <!--END_QUOTE-->
 
 ---
