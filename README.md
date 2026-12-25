@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-I enjoy life when things are happening. I don't care if it's good things or bad things. That means you're alive. - Joan Rivers
+To earn more you must learn more. - Brian Tracy
 <!--END_QUOTE-->
 
 ---
