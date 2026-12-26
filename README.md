@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-To earn more you must learn more. - Brian Tracy
+Happiness can be found, even in the darkest of times, if one only remembers to turn on the light. - Albus Dumbledore
 <!--END_QUOTE-->
 
 ---
