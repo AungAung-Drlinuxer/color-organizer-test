@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Happiness can be found, even in the darkest of times, if one only remembers to turn on the light. - Albus Dumbledore
+Success and failure come and go, but don't let them define you. It's who you are that matters. - Kamal Ravikant
 <!--END_QUOTE-->
 
 ---
