@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Success and failure come and go, but don't let them define you. It's who you are that matters. - Kamal Ravikant
+The mirror is a worthless invention. The only way to truly see yourself is in the reflection of someone elses. eyes. - Voltaire
 <!--END_QUOTE-->
 
 ---
