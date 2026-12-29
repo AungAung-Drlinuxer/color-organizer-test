@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-The mirror is a worthless invention. The only way to truly see yourself is in the reflection of someone elses. eyes. - Voltaire
+Take interest and even delight in doing the small things well. - Jim Rohn
 <!--END_QUOTE-->
 
 ---
