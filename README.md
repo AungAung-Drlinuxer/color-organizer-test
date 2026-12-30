@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Take interest and even delight in doing the small things well. - Jim Rohn
+Fools talk, cowards are silent, wise men listen. - Carlos Ruiz Zafon
 <!--END_QUOTE-->
 
 ---
