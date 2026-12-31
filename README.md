@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Fools talk, cowards are silent, wise men listen. - Carlos Ruiz Zafon
+Don't wait for extraordinary opportunities. Seize common occasions and make them great. - Orison Swett Marden
 <!--END_QUOTE-->
 
 ---
