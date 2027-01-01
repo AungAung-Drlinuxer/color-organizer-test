@@ -16,7 +16,7 @@ Check out the latest deployed version here:
 ## 📜 Quote of the Day
 
 <!--START_QUOTE-->
-Don't wait for extraordinary opportunities. Seize common occasions and make them great. - Orison Swett Marden
+You will face many defeats in life, but never let yourself be defeated. - Maya Angelou
 <!--END_QUOTE-->
 
 ---
